@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.venv/
+.ruff_cache/
+__pycache__/
+labs/lab01/data/*.csv
+labs/lab01/data/*.json
