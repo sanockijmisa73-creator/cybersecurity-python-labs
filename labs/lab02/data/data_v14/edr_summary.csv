@@ -1,0 +1,8 @@
+Hostname,ThreatName,Low,Medium,High,Critical,Total,Unresolved
+SRV-DB01,CredentialDumping.Demo,0,0,0,1,1,1
+SRV-DB01,Ransomware.Demo,0,0,0,1,1,1
+SRV-WEB01,Trojan.Demo,0,0,1,0,1,0
+SRV-WEB01,WebShell.Demo,0,0,1,0,1,0
+WS-002,SuspiciousPowerShell,0,0,2,0,2,2
+WS-002,Trojan.Demo,0,0,0,1,1,0
+WS-005,CredentialDumping.Demo,0,0,0,1,1,1
