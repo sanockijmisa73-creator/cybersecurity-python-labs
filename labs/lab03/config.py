@@ -1,0 +1,5 @@
+VARIANT = 14
+UNIT = "score"
+THRESHOLD = 6.0
+MIN_VALUE = 0.0
+MAX_VALUE = 10.0
